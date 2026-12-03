@@ -1,2 +1,1 @@
-# create-endpoints-simple-without-database-nextjs-typescript
-Simple EndPoints with No Database
+# Creating Simple EndPoints without Database Involvement
